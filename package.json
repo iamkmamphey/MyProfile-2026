@@ -1,0 +1,17 @@
+{
+  "name": "alexander-mamphey-profile",
+  "version": "1.0.0",
+  "description": "Interactive professional profile website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "profile",
+    "devops",
+    "portfolio"
+  ],
+  "author": "Alexander Mamphey",
+  "license": "MIT"
+}
